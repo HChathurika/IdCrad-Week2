@@ -4,7 +4,7 @@ function IdCard(props) {
   
 
   return(
-    <div>
+    <div className="card">
     
       <img src = {props.picture} alt="IdCard"></img>
       <ul>

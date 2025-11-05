@@ -1,5 +1,5 @@
 .App {
-  text-align: center;
+  text-align: left;
 }
 
 .App-logo {
@@ -36,3 +36,12 @@
     transform: rotate(360deg);
   }
 }
+.card {
+  border: 2px solid black;        /* 🟩 black border */
+  border-radius: 10px;            /* 🟩 rounded corners */
+  padding: 20px;                  /* 🟩 space inside the card */
+  margin: 15px;                   /* 🟩 space between cards */
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2); /* 🟩 subtle shadow */
+  width: 300px;                   /* 🟩 optional fixed width */
+}
+
